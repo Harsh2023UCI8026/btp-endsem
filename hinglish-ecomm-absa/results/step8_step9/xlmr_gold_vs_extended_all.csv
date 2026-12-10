@@ -1,0 +1,3 @@
+,Detection P,Detection R,Detection F1,Aspect+Sentiment P,Aspect+Sentiment R,Aspect+Sentiment F1,Macro F1
+"XLM-R (gold, 3 seeds)",0.485 ± 0.016,0.670 ± 0.036,0.562 ± 0.004,0.416 ± 0.011,0.574 ± 0.034,0.481 ± 0.005,0.434 ± 0.008
+"XLM-R (extended, 3 seeds)",0.628 ± 0.007,0.732 ± 0.020,0.676 ± 0.010,0.565 ± 0.008,0.659 ± 0.025,0.608 ± 0.015,0.551 ± 0.011

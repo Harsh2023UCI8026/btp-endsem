@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/**/*.js": {
+      "maxDuration": 300,
+      "excludeFiles": "{artifacts/**,annotation/**,data/**,notebooks/**,report/**,results/**,slides/**,docs/**,deploy/**,backend/**,dashboard/**}"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/dashboard/index.html"
+    }
+  ],
+  "framework": null
+}

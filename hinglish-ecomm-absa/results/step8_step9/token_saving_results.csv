@@ -1,0 +1,17 @@
+app,n_reviews,k,tokens_full,tokens_clustered,tokens_saved_pct,fidelity_cluster,fidelity_random,top5_neg_overlap_cluster,top5_neg_overlap_random,tokenizer
+Meesho,118,5,5008,243,95.1,0.743,0.385,0.4,0.21,GPT tokenizer
+Meesho,118,10,5008,555,88.9,0.836,0.655,0.4,0.47,GPT tokenizer
+Meesho,118,20,5008,1024,79.6,0.928,0.835,0.6,0.73,GPT tokenizer
+Meesho,118,40,5008,1863,62.8,0.949,0.922,0.8,0.79,GPT tokenizer
+Meesho,118,5,4134,220,94.7,0.743,0.385,0.4,0.21,XLM-R tokenizer
+Meesho,118,10,4134,483,88.3,0.836,0.655,0.4,0.47,XLM-R tokenizer
+Meesho,118,20,4134,849,79.5,0.928,0.835,0.6,0.73,XLM-R tokenizer
+Meesho,118,40,4134,1510,63.5,0.949,0.922,0.8,0.79,XLM-R tokenizer
+Shopsy,118,5,5233,248,95.3,0.842,0.514,0.6,0.35,GPT tokenizer
+Shopsy,118,10,5233,479,90.8,0.856,0.681,0.6,0.51,GPT tokenizer
+Shopsy,118,20,5233,861,83.5,0.914,0.851,1.0,0.7,GPT tokenizer
+Shopsy,118,40,5233,1939,62.9,0.889,0.943,0.6,0.78,GPT tokenizer
+Shopsy,118,5,4426,215,95.1,0.842,0.514,0.6,0.35,XLM-R tokenizer
+Shopsy,118,10,4426,422,90.5,0.856,0.681,0.6,0.51,XLM-R tokenizer
+Shopsy,118,20,4426,742,83.2,0.914,0.851,1.0,0.7,XLM-R tokenizer
+Shopsy,118,40,4426,1627,63.2,0.889,0.943,0.6,0.78,XLM-R tokenizer

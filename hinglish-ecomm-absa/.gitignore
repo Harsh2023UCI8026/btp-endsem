@@ -1,0 +1,30 @@
+# ---- Python / notebooks ----
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+# ---- OS / editor ----
+.DS_Store
+# ---- secrets / env ----
+.env
+*.log
+node_modules/
+.vercel/
+# ---- build artifacts ----
+artifacts/
+.codex-build/
+# ---- large files (keep locally, do not push) ----
+results/step8_step9/large/
+*.npz
+models/
+best_xlmr_ext/
+aspect_encoder/
+*.safetensors
+*.pt
+*.bin
+# ---- working files not meant for GitHub ----
+private_not_for_github/
+annotation/raw_labels 2/
+annotation/raw_labels.zip
+data/scraped/
+*.zip

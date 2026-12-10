@@ -1,0 +1,70 @@
+{
+ "retrieval": {
+  "general encoder": {
+   "top1_shares_aspect": 0.487,
+   "top1_shares_aspect_and_sentiment": 0.405,
+   "P@3_aspect_and_sentiment": 0.371
+  },
+  "aspect-aware encoder": {
+   "top1_shares_aspect": 0.677,
+   "top1_shares_aspect_and_sentiment": 0.603,
+   "P@3_aspect_and_sentiment": 0.575
+  }
+ },
+ "rag_fusion": {
+  "general encoder": {
+   "best_lambda": 1.0,
+   "val F1 curve": {
+    "1.0": 0.572,
+    "0.9": 0.572,
+    "0.8": 0.572,
+    "0.7": 0.565,
+    "0.6": 0.565,
+    "0.5": 0.545,
+    "0.4": 0.544,
+    "0.3": 0.494
+   },
+   "test F1 model only": 0.589,
+   "test F1 with RAG": 0.589,
+   "test F1 with RAG (no Overall)": 0.578,
+   "test detection F1 with RAG": 0.667
+  },
+  "aspect-aware encoder": {
+   "best_lambda": 1.0,
+   "val F1 curve": {
+    "1.0": 0.572,
+    "0.9": 0.572,
+    "0.8": 0.572,
+    "0.7": 0.569,
+    "0.6": 0.567,
+    "0.5": 0.556,
+    "0.4": 0.552,
+    "0.3": 0.538
+   },
+   "test F1 model only": 0.589,
+   "test F1 with RAG": 0.589,
+   "test F1 with RAG (no Overall)": 0.578,
+   "test detection F1 with RAG": 0.667
+  }
+ },
+ "xlmr_all": {
+  "XLM-R (gold, 3 seeds)": {
+   "Aspect+Sentiment F1": "0.481 \u00b1 0.005",
+   "Detection F1": "0.562 \u00b1 0.004",
+   "Macro F1": "0.434 \u00b1 0.008"
+  },
+  "XLM-R (extended, 3 seeds)": {
+   "Aspect+Sentiment F1": "0.608 \u00b1 0.015",
+   "Detection F1": "0.676 \u00b1 0.010",
+   "Macro F1": "0.551 \u00b1 0.011"
+  }
+ },
+ "xlmr_no_overall": {
+  "XLM-R (gold, 3 seeds)": {
+   "Aspect+Sentiment F1": "0.481 \u00b1 0.011"
+  },
+  "XLM-R (extended, 3 seeds)": {
+   "Aspect+Sentiment F1": "0.595 \u00b1 0.013"
+  }
+ }
+}
